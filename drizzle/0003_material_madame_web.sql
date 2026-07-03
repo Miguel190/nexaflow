@@ -1,0 +1,2 @@
+ALTER TABLE "companies" ADD COLUMN "whatsapp_phone_number_id" text;--> statement-breakpoint
+ALTER TABLE "companies" ADD CONSTRAINT "companies_whatsapp_phone_number_id_unique" UNIQUE("whatsapp_phone_number_id");

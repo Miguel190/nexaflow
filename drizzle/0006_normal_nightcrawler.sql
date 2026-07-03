@@ -1,0 +1,1 @@
+ALTER TABLE "companies" ADD COLUMN "max_users" integer DEFAULT 10 NOT NULL;
